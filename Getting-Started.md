@@ -1,0 +1,1 @@
+Start by creating a file with a `.graphdl` extension
